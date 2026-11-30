@@ -269,4 +269,11 @@ footer a {
   margin-bottom: 12px;
   display: block;
 }
-    }
+  .card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  display: block;
+}
