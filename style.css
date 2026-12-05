@@ -272,13 +272,14 @@ footer a {
 }
 .product-grid {
   display: grid;
-  grid-template-columns:repeat(2, minmax(260px, 1fr));
+  grid-template-columns: repeat(2, minmax(220px, 1fr));
   gap: 20px;
 }
+
 .card {
   display: block;
   width: 100%;
-  max-width: 340px;
+  max-width: none;
   height: auto;
   padding: 0.9rem;
   align-self: start;
