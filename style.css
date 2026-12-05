@@ -403,3 +403,18 @@ footer a {
   width: 100%;
   object-fit: cover;
 }
+/* Fix tall card height and image alignment */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: auto;
+}
+
+.card .product-ing {
+  height: 160px;
+  max-height: 160px;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
