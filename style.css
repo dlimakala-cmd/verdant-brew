@@ -272,7 +272,7 @@ footer a {
 }
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns:repeat(2, minmax(260px, 1fr));
   gap: 20px;
 }
 }
@@ -418,4 +418,9 @@ footer a {
   width: 100%;
   object-fit: cover;
   display: block;
+}
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
 }
