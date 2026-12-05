@@ -405,10 +405,11 @@ footer a {
 }
 /* Fix tall card height and image alignment */
 .card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  display: block;
+  max-width: 340px;
   height: auto;
+  padding: 0.9rem;
+  align-self: start;
 }
 
 .card .product-ing {
