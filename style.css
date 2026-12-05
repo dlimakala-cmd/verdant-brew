@@ -378,3 +378,17 @@ footer a {
   font-weight: 600;
   color: #2f5d3a;
 }
+.add-to-order {
+  margin-top: 0.6rem;
+  padding: 0.45rem 0.9rem;
+  background-color: #2f5d3a;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.add-to-order:hover {
+  background-color: #24482c;
+}
