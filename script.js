@@ -50,7 +50,7 @@ placeOrderBtn.addEventListener("click", () => {
     orderStatusEl.textContent = "Your order is empty.";
     return;
   }
- orderStatusEl.textContent = Order confirmed! Total: $${orderTotalEl.textContent};
+ orderStatusEl.textContent = 'Order confirmed! Total: $${orderTotalEl.textContent}';
   order.length = 0;
   renderOrder();
 });
