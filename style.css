@@ -392,17 +392,6 @@ footer a {
 .add-to-order:hover {
   background-color: #24482c;
 }
-/* Product cards sizing adjustment */
-.card {
-  max-width: 340px;
-  padding: 0.9rem;
-}
-
-.card .product-ing {
-  max-height: 170px;
-  width: 100%;
-  object-fit: cover;
-}
 /* Fix tall card height and image alignment */
 .card {
   display: block;
