@@ -435,4 +435,22 @@ footer a {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+  .product-grid .card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-grid .card .product-img,
+.product-grid .card .product-video {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
+
+.product-grid .card .card-footer {
+  margin-top: auto;
+}
 }
