@@ -395,12 +395,9 @@ footer a {
 }
 /* Fix tall card height and image alignment */
 .card {
-  display: block;
   width: 100%;
   max-width: none;
-  height: auto;
   padding: 0.9rem;
-  align-self: start;
 }
 
 .card .product-ing {
