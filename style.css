@@ -281,7 +281,7 @@ footer a {
   display: flex;
   width: 100%;
   max-width: none;
-  height: auto;
+  height: 350px;
 }
 
 .card img {
