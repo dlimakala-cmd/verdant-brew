@@ -155,6 +155,7 @@ body {
 }
 .card {
   background: #ffffff;
+ height: 350px;
   padding: 28px;
   border-radius: 18px;
   text-align: left;
