@@ -506,11 +506,6 @@ footer a {
 .product-grid > .card .add-to-order {
   margin-top: auto;
 }
-@media (max-width: 768px) {
-  html, body {
-    overflow-x: hidden;
-    max-width: 100%;
-  }
 
   .product-grid {
     grid-template-columns: 1fr;
@@ -536,5 +531,21 @@ footer a {
     padding: 8px 12px;
     font-size: 0.9rem;
     white-space: nowrap;
+  }
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+}
+.product-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .product-grid > .card {
+    min-height: auto;
+    width: 100%;
+    max-width: 100%;
   }
 }
