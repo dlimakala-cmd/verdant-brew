@@ -416,13 +416,6 @@ footer a {
   }
 }
 
-@media (max-width: 600px) {
-  .product-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-}
   .product-grid .card {
   display: flex;
   flex-direction: column;
@@ -494,22 +487,6 @@ footer a {
 .product-grid > .card p {
   flex-grow: 1;
 }
-
-.product-grid > .card .card-footer,
-.product-grid > .card .add-to-order {
-  margin-top: auto;
-}
-
-  .product-grid {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-
-  .product-grid > .card {
-    min-height: auto;
-    width: 100%;
-    max-width: 100%;
-  }
 
   .card-footer {
     display: flex;
