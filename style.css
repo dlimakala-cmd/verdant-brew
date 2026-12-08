@@ -549,15 +549,4 @@ footer a {
     max-width: 100%;
   }
 }
-@media (min-width: 769px) {
-  .product-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    align-items: stretch;
-  }
 
-  .product-grid > .card {
-    width: auto;
-    max-width: none;
-  }
-}
