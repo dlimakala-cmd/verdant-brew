@@ -426,7 +426,6 @@ footer a {
   .product-grid .card {
   display: flex;
   flex-direction: column;
-  height: 100%;
 }
 
 .product-grid .card .product-img,
@@ -440,12 +439,6 @@ footer a {
 
 .product-grid .card .card-footer {
   margin-top: auto;
-}
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  align-items: stretch;
 }
 .product-grid .card img {
   width: 100%;
