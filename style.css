@@ -432,7 +432,7 @@ footer a {
 }
 
 .product-grid .card .product-img,
-.product-grid .card .product-video {
+{
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
@@ -442,5 +442,9 @@ footer a {
 
 .product-grid .card .card-footer {
   margin-top: auto;
+}
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
